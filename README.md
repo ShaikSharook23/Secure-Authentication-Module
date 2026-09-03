@@ -149,19 +149,6 @@ sequenceDiagram
 - 6-digit code with 30-second validity
 - Rate limiting on verification attempts
 
-## 👥 Team
-
-### Core Developers
-- **Cahal Agarwalla** - Developer
-  - [LinkedIn](https://linkedin.com/in/cahal-agarwalla)
-  - [GitHub](https://github.com/CaHHaL)
-  - [Twitter](https://x.com/CahalAgarwalla)
-
-- **Jagrati Dwivedi** - Developer
-  - [LinkedIn](https://www.linkedin.com/in/jagrati-dwivedi-0389a8289/)
-  - [GitHub](https://www.linkedin.com/in/jagrati-dwivedi-0389a8289/)
-  - [Twitter](https://www.linkedin.com/in/jagrati-dwivedi-0389a8289/)
-
 ## 🤝 Contributing
 
 1. Fork the repository
